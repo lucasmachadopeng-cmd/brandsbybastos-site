@@ -1,0 +1,1130 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brands by Bastos — Branding para marcas de moda</title>
+<meta name="description" content="Studio de branding, motion e design para marcas de moda e lifestyle. Posicionamento, identidade e aplicação: a marca completa no ar em 6 semanas.">
+<meta property="og:title" content="Brands by Bastos">
+<meta property="og:description" content="Marcas desejadas nascem antes do primeiro drop.">
+<meta property="og:image" content="https://brandsbybastos.com.br/assets/depoimento-laura-poster.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brandsbybastos.com.br">
+<link rel="canonical" href="https://brandsbybastos.com.br">
+
+<!-- ── Meta Pixel ──────────────────────────────────────────────────────────
+     PIXEL_ID é trocado pelo id real assim que o pixel existir na conta
+     1442067524749365. Enquanto for PIXEL_ID o fbq não inicializa: melhor
+     não disparar nada do que disparar para um id inventado. ──────────── -->
+<script>
+window.BBB_PIXEL='PIXEL_ID';
+(function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)})(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+if(window.BBB_PIXEL && window.BBB_PIXEL!=='PIXEL'+'_ID'){
+  fbq('init',window.BBB_PIXEL); fbq('track','PageView');
+}
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+ src="https://www.facebook.com/tr?id=PIXEL_ID&ev=PageView&noscript=1"></noscript>
+<!-- ──────────────────────────────────────────────────────────────────── -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+
+<style>
+/* ─────────────────────────────────────────────────────────────────────────
+   Brands by Bastos — lead page
+   Estética: grotesca suíça + serifa Times, cinzas, azul só no que é ação.
+   Referência de linguagem visual: marcados.me (Neue Haas Grotesk + Times).
+   Neue Haas é licenciada: no Mac cai em Helvetica Neue, fora dele em Inter.
+   Uma página, responsiva. Mobile é o layout base; o desktop expande.
+   ───────────────────────────────────────────────────────────────────────── */
+:root{
+  --bg:#F2F2F2; --surface:#FFFFFF; --ink:#1C1C1C; --ink-2:#363636; --body:#636363;
+  --muted:#8A8A8A; --line:rgba(28,28,28,.10); --line-2:rgba(28,28,28,.17);
+  --soft:#E6E6E6; --soft-2:#DBDBDB; --accent:#016BFF; --accent-hover:#2A82FF;
+  --sans:"Helvetica Neue",Helvetica,"Inter",Arial,sans-serif;
+  --serif:"Times New Roman",Times,serif;
+  --ease:cubic-bezier(.2,.8,.2,1); --rise:cubic-bezier(.1,.9,.2,1);
+  --gut:24px; --max:1200px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul{padding:0;list-style:none}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;
+  padding-inline:max(var(--gut),env(safe-area-inset-left,0px))}
+
+/* micro-rótulo com barra, assinatura da referência */
+.eyebrow{display:inline-block;font:500 12px/1 var(--sans);letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted)}
+.eyebrow::before{content:"/";margin-right:.45em;color:var(--ink);opacity:.45}
+
+.display{font-weight:600;letter-spacing:-.035em;line-height:1.02;color:var(--ink);
+  text-wrap:balance}
+.h2{font-size:clamp(30px,6.4vw,54px)}
+.lead{margin-top:18px;font-size:clamp(16px,2.1vw,19px);line-height:1.5;color:var(--body);
+  max-width:46ch;text-wrap:pretty}
+
+.section{padding-top:clamp(72px,11vw,140px)}
+.s-head{margin-bottom:clamp(28px,4.5vw,52px)}
+.s-head .h2{margin-top:14px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  height:54px;padding:0 26px;border:1px solid transparent;border-radius:4px;
+  font:500 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;
+  text-decoration:none;white-space:nowrap;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;transition:background .2s,color .2s,transform .12s}
+.btn:active{transform:scale(.985)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn svg{width:14px;height:14px;flex:none}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent-hover)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn.ghost:hover{background:var(--soft)}
+.btn.block{width:100%}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px}
+
+/* ── nav ─────────────────────────────────────────────────────────────── */
+.nav{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;
+  height:76px}
+.logo{display:inline-flex;color:var(--ink)}
+.logo svg{height:19px;width:auto;display:block}
+.nav-links{display:none;gap:36px;font:500 12px/1 var(--sans);letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-2)}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{color:var(--ink)}
+.nav .btn{display:none;height:40px;padding:0 18px;font-size:11px}
+.burger{all:unset;cursor:pointer;width:24px;height:24px;padding:10px;margin:-10px;color:var(--ink)}
+.burger svg{width:24px;height:24px;display:block}
+.burger:focus-visible,.menu-close:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+.menu{position:fixed;inset:0;z-index:100;background:rgba(242,242,242,.97);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  display:flex;flex-direction:column;visibility:hidden;opacity:0;
+  transition:opacity .28s ease,visibility 0s linear .28s;
+  padding-inline:max(var(--gut),env(safe-area-inset-left,0px));
+  padding-bottom:max(32px,env(safe-area-inset-bottom,0px))}
+.menu.open{visibility:visible;opacity:1;transition:opacity .28s ease}
+.menu-top{display:flex;align-items:center;justify-content:space-between;height:76px}
+.menu-close{all:unset;cursor:pointer;width:24px;height:24px;color:var(--ink)}
+.menu-close svg{width:24px;height:24px;display:block}
+.menu ul{margin-top:28px}
+.menu li{border-top:1px solid var(--line)}
+.menu li a{display:flex;align-items:center;justify-content:space-between;padding:22px 0;
+  font:600 clamp(28px,8vw,38px)/1 var(--sans);letter-spacing:-.03em;text-decoration:none}
+.menu li a svg{width:18px;height:18px;color:var(--muted)}
+.menu-cta{margin-top:auto;padding-top:32px}
+body.lock{overflow:hidden}
+
+/* ── hero ────────────────────────────────────────────────────────────── */
+.hero{padding-bottom:0}
+.hero-grid{display:grid;padding-top:clamp(34px,6vw,76px);padding-bottom:clamp(8px,1.4vw,16px)}
+/* o hero já respira sozinho; /PROVA não precisa do recuo cheio de seção */
+#prova{padding-top:clamp(34px,4.4vw,58px)}
+.hero h1{font-size:clamp(40px,7.4vw,86px);max-width:15ch}
+.hero h1 .dim{color:var(--muted)}
+.hero .lead{margin-top:22px;max-width:50ch}
+.hero-actions{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px}
+.hero-meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 18px;
+  font:500 12px/1.5 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hero-meta b{color:var(--ink);font-weight:500}
+@keyframes rise{from{opacity:0;transform:translateY(20px);filter:blur(3px)}
+  to{opacity:1;transform:none;filter:none}}
+.hero h1,.hero .eyebrow,.hero .lead,.hero-actions,.hero-meta{
+  animation:rise .85s var(--rise) both}
+.hero .eyebrow{animation-delay:.02s}.hero h1{animation-delay:.08s}
+.hero .lead{animation-delay:.18s}.hero-actions{animation-delay:.26s}
+.hero-meta{animation-delay:.32s}
+
+/* ── quadrados de perfil ──────────────────────────────────────────────
+   Mesma linguagem dos blocos de /A OFERTA e dos quadrados do marcados.me:
+   fundo cheio, rótulo com barra no alto, nome na base, pílula de acesso. */
+.igs{display:grid;gap:10px;margin-top:clamp(22px,3vw,38px)}
+.ig{display:flex;flex-direction:column;min-height:clamp(178px,23vw,262px);
+  padding:22px;border-radius:10px;background:var(--soft);color:var(--ink);
+  text-decoration:none;transition:transform .25s var(--ease)}
+.ig:hover{transform:translateY(-3px)}
+.ig .k{font:600 12px/1 var(--sans);letter-spacing:.02em;color:var(--ink)}
+.ig .k::before{content:"/";margin-right:.1em}
+.ig h3{margin-top:auto;padding-top:22px;letter-spacing:-.03em;
+  font:600 clamp(19px,2vw,24px)/1.12 var(--sans)}
+.ig .h{margin-top:6px;font-size:14px;color:var(--body)}
+.ig .go{margin-top:17px;align-self:flex-start;display:inline-flex;align-items:center;
+  gap:7px;height:36px;padding:0 15px;border-radius:999px;
+  background:var(--ink);color:var(--surface);font:500 13px/1 var(--sans)}
+.ig .go svg{width:12px;height:12px}
+.ig.pale{background:var(--surface)}
+.ig.blue{background:var(--accent)}
+.ig.blue .k,.ig.blue h3{color:#fff}
+.ig.blue .h{color:rgba(255,255,255,.78)}
+.ig.blue .go{background:#fff;color:var(--accent)}
+.ig.dark{background:#0B0B0B}
+.ig.dark .k,.ig.dark h3{color:#fff}
+.ig.dark .h{color:#A6A6A6}
+.ig.dark .go{background:#fff;color:#0B0B0B}
+.ig.soon{cursor:default}
+.ig.soon:hover{transform:none}
+.ig.soon .go{background:var(--soft-2);color:var(--muted)}
+.ig.soon .h{color:var(--muted)}
+
+/* ── prova: o vídeo ──────────────────────────────────────────────────── */
+.proof-grid{display:grid;gap:clamp(32px,5vw,64px);align-items:center}
+.pull{font:400 clamp(26px,5.4vw,44px)/1.15 var(--serif);letter-spacing:-.015em;
+  color:var(--ink);text-wrap:balance}
+.proof-by{margin-top:26px;display:flex;align-items:center;gap:14px}
+.proof-by img{width:46px;height:46px;border-radius:50%;flex:none}
+.proof-by .n{font-size:16px;font-weight:500;line-height:1.3}
+.proof-by .d{font-size:14px;color:var(--muted);line-height:1.3}
+
+.vid{position:relative;max-width:380px;border-radius:6px;overflow:hidden;
+  background:#0B0B0B;aspect-ratio:9/16}
+.vid video{width:100%;height:100%;object-fit:cover;cursor:pointer}
+.vid-btn{all:unset;position:absolute;top:14px;right:14px;z-index:2;cursor:pointer;
+  display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 14px;border-radius:999px;
+  background:rgba(12,12,14,.56);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.22);color:#fff;
+  font:500 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;transition:background .18s}
+.vid-btn:hover{background:rgba(12,12,14,.8)}
+.vid-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* resultado medido — some sozinho enquanto não tiver número */
+.metric{margin-top:34px;padding:22px 24px;border-left:2px solid var(--accent);background:var(--surface)}
+.metric .n{font:600 clamp(30px,5vw,44px)/1 var(--sans);letter-spacing:-.03em}
+.metric .t{margin-top:8px;font-size:15px;color:var(--body);max-width:40ch}
+.metric[hidden]{display:none}
+
+/* ── oferta: blocos chapados ──────────────────────────────────────────
+   Linguagem dos quadrados do marcados.me: fundo cheio, sem borda, rótulo
+   com barra no topo e o título empurrado para a base. O que segura o
+   minimalismo é a proporção — só dois dos doze têm cor; o resto é cinza. */
+.stack{display:grid;gap:10px}
+.item{display:flex;flex-direction:column;min-height:clamp(170px,30vw,292px);
+  padding:22px;border-radius:10px;background:var(--soft)}
+/* sem caixa alta aqui: "BbBlueprint" vira "BBBLUEPRINT" e trava a leitura.
+   Os rótulos de seção continuam em caixa alta; estes são nomes de etapa. */
+.item .k{font:600 12px/1 var(--sans);letter-spacing:.02em;color:var(--ink)}
+.item .k::before{content:"/";margin-right:.1em}
+.item h3{margin-top:auto;padding-top:26px;letter-spacing:-.03em;
+  font:600 clamp(21px,2.2vw,26px)/1.1 var(--sans)}
+.item p{margin-top:11px;font-size:15px;line-height:1.5;color:var(--body)}
+.item.pale{background:var(--surface)}
+.item.blue{background:var(--accent)}
+.item.dark{background:#0B0B0B}
+.item.blue .k,.item.blue h3,.item.dark .k,.item.dark h3{color:#fff}
+.item.blue p{color:rgba(255,255,255,.82)}
+.item.dark p{color:#A6A6A6}
+
+/* ── carrossel (resultados) ─────────────────────────────────────────── */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:12px;overflow-x:auto;
+  scroll-snap-type:x mandatory;scrollbar-width:none;align-items:stretch;
+  margin-inline:calc(var(--gut) * -1);padding-inline:var(--gut);padding-bottom:4px}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start;min-width:0}
+
+/* ── resultados ──────────────────────────────────────────────────────── */
+.s-head.row{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.arrows{display:flex;gap:8px;flex:none}
+.arrows button{all:unset;cursor:pointer;width:46px;height:46px;border-radius:50%;display:grid;
+  place-items:center;border:1px solid var(--line-2);color:var(--ink);transition:background .18s}
+.arrows button:hover:not([disabled]){background:var(--soft)}
+.arrows button svg{width:19px;height:19px}
+.arrows button[disabled]{color:var(--muted);opacity:.42;cursor:default}
+.arrows button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.review{display:flex;flex-direction:column;padding:28px;min-height:400px}
+.review .q{font:400 clamp(22px,4.4vw,27px)/1.2 var(--serif);letter-spacing:-.01em;color:var(--ink)}
+.review .more{margin-top:18px;font-size:15px;line-height:1.55;color:var(--body)}
+.r-foot{margin-top:auto;padding-top:26px;border-top:1px solid var(--line);
+  display:flex;flex-direction:column;gap:18px}
+.profile{display:flex;align-items:center;gap:13px}
+.profile img{width:46px;height:46px;border-radius:50%;flex:none}
+.profile .n{font-size:16px;font-weight:500;line-height:1.3}
+.profile .d{font-size:14px;color:var(--muted);line-height:1.3}
+.r-foot .btn{height:44px;font-size:11px}
+
+/* ── cards de case: mesma composição das slides de case da apresentação ─
+   Faixa colorida com a marca no topo, nome, @, escopo em pílulas e a
+   fundadora no pé. O card inteiro é o link para o Instagram da marca.
+   A cor de cada faixa é amostrada do fundo da própria logo, para a
+   imagem encostar no card sem emenda visível. ──────────────────────── */
+a.review{text-decoration:none;transition:transform .22s var(--ease),border-color .2s}
+a.review:hover{transform:translateY(-4px);border-color:var(--line-2)}
+a.review:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.review{padding:0;overflow:hidden}
+.c-art{height:clamp(170px,22vw,206px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.c-art img{width:100%;height:100%;object-fit:contain}
+.c-body{display:flex;flex-direction:column;flex:1;padding:24px 26px 26px}
+.c-name{font-size:clamp(19px,2.4vw,22px);font-weight:600;letter-spacing:-.025em}
+.c-h{margin-top:5px;font-size:14px;color:var(--muted)}
+.c-h .go{margin-left:5px;color:var(--accent);font-weight:500}
+.c-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}
+.c-chips span{padding:5px 11px;border-radius:999px;background:var(--soft);
+  font-size:12px;line-height:1.25;color:var(--body)}
+.review .q{margin-top:22px;font-size:clamp(19px,2.6vw,22px)}
+.review .more{margin-top:14px;font-size:14px}
+.r-foot{padding-top:22px}
+
+/* ── cta final ───────────────────────────────────────────────────────── */
+.close{padding-top:clamp(84px,12vw,160px)}
+.close .h2{font-size:clamp(32px,7.4vw,66px)}
+.close .h2 .dim{color:var(--muted)}
+.close .lead{max-width:38ch}
+.close-actions{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
+.close-meta{margin-top:30px;padding-top:24px;border-top:1px solid var(--line);
+  display:grid;gap:14px;max-width:52ch}
+.close-meta div{display:flex;gap:12px;font-size:15px;line-height:1.5;color:var(--body)}
+.close-meta b{font-weight:500;color:var(--ink)}
+.close-meta div::before{content:"";flex:none;width:6px;height:6px;margin-top:.55em;
+  border-radius:50%;background:var(--accent)}
+
+/* ── rodapé ──────────────────────────────────────────────────────────── */
+.foot{margin-top:clamp(84px,12vw,150px)}
+.foot-mark{display:block;color:#E0E0E0}
+.foot-mark svg{display:block;width:100%;height:auto}
+.foot-row{margin-top:26px;border-top:1px solid var(--line);
+  padding-block:22px max(28px,env(safe-area-inset-bottom,0px));
+  display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.foot-row,.foot-row a{font:500 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);text-decoration:none}
+.foot-row a:hover{color:var(--ink)}
+.foot-row ul{display:flex;flex-wrap:wrap;gap:24px}
+.foot-row svg{width:10px;height:10px;margin-left:3px;vertical-align:-1px}
+.colophon{width:100%;order:3;color:var(--muted);opacity:.75}
+
+
+
+/* ── o que muda: a equação do Dream Outcome em etiquetas ─────────────── */
+.eq{display:grid;gap:18px;justify-items:center;margin-top:8px}
+.eq-row{display:grid;gap:14px;justify-items:center;align-items:start;width:100%}
+.eq-op{font:300 34px/1 var(--sans);color:var(--muted);align-self:center}
+.eq-cell{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:270px}
+.eq-cell svg{width:148px;height:auto;display:block}
+.eq-cap{margin-top:18px;font:600 17px/1.25 var(--sans);letter-spacing:-.02em;color:var(--ink)}
+.eq-sub{margin-top:6px;font-size:14px;line-height:1.45;color:var(--body)}
+.eq-foot{margin-top:28px;padding-top:24px;border-top:1px solid var(--line);
+  font-size:clamp(16px,2.2vw,19px);line-height:1.5;color:var(--body);max-width:52ch;text-align:center}
+.eq-foot b{color:var(--ink);font-weight:500}
+@media (min-width:760px){
+  .eq-row{grid-template-columns:auto 44px auto 44px auto;justify-content:center;gap:10px}
+  .eq-op{font-size:30px}
+}
+
+
+/* ── seção escura "Oi, eu sou o Lucas" (linguagem do marcados.me) ────── */
+.me{margin-top:clamp(72px,11vw,140px);background:#0E0E0E;color:#fff;
+  padding-block:clamp(56px,9vw,116px)}
+.me-grid{display:grid;gap:clamp(30px,4.5vw,64px);align-items:start}
+.me-ph{position:relative;width:100%;max-width:330px;border-radius:10px;overflow:hidden;
+  background:#1A1A1A;aspect-ratio:4/5}
+.me-ph img{width:100%;height:100%;object-fit:cover;display:block}
+/* slot reservado enquanto a foto definitiva não existe */
+.me-ph.slot{display:flex;flex-direction:column;justify-content:space-between;
+  padding:20px;background:#141414;border:1px dashed #303030}
+.slot-k{font:600 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#6A6A6A}
+.slot-t{font:400 13px/1.4 var(--sans);color:#4E4E4E}
+.pill{display:inline-block;padding:7px 13px;border:1px solid var(--accent);border-radius:999px;
+  color:var(--accent);font:500 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.me h2{margin-top:22px;font:600 clamp(29px,4.6vw,44px)/1.06 var(--sans);letter-spacing:-.035em;color:#fff}
+.me-body{margin-top:26px;display:grid;gap:17px}
+.me-body p{font-size:15px;line-height:1.62;color:#A6A6A6;max-width:56ch}
+.me-body p b{color:#fff;font-weight:500}
+.me-body hr{width:100%;height:0;margin:9px 0;border:0;border-top:1px solid #272727}
+.me-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:28px}
+.me-tags span{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;
+  background:#1D1D1D;font:500 12px/1 var(--sans);color:#C4C4C4}
+@media (min-width:760px){
+  .me-grid{grid-template-columns:minmax(0,330px) minmax(0,1fr)}
+  .me-ph{position:sticky;top:40px}
+}
+
+/* ── popup de aplicação ──────────────────────────────────────────────── */
+.ov{position:fixed;inset:0;z-index:200;display:grid;place-items:center;
+  padding:max(20px,env(safe-area-inset-left,0px));
+  background:rgba(20,20,22,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  opacity:0;visibility:hidden;transition:opacity .26s var(--ease),visibility 0s linear .26s}
+.ov.on{opacity:1;visibility:visible;transition:opacity .26s var(--ease)}
+.ap{position:relative;width:100%;max-width:468px;max-height:calc(100dvh - 40px);overflow-y:auto;
+  background:var(--surface);border-radius:8px;padding:clamp(26px,5vw,38px);
+  transform:translateY(14px) scale(.98);transition:transform .3s var(--rise)}
+.ov.on .ap{transform:none}
+.ap h2{margin-top:12px;font:600 clamp(25px,5.4vw,31px)/1.08 var(--sans);letter-spacing:-.03em}
+.ap .sub{margin-top:12px;font-size:15px;line-height:1.5;color:var(--body)}
+.ap-x{all:unset;position:absolute;top:14px;right:14px;cursor:pointer;width:34px;height:34px;
+  display:grid;place-items:center;border-radius:50%;color:var(--muted)}
+.ap-x:hover{background:var(--soft);color:var(--ink)}
+.ap-x:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ap-x svg{width:17px;height:17px}
+.fields{margin-top:24px;display:grid;gap:13px}
+.f label{display:block;font:500 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:7px}
+.f input{width:100%;height:50px;padding:0 14px;border:1px solid var(--line-2);border-radius:5px;
+  background:var(--bg);color:var(--ink);font:400 16px/1 var(--sans);
+  -webkit-appearance:none;transition:border-color .16s,background .16s}
+.f input:focus{outline:none;border-color:var(--accent);background:var(--surface)}
+.f input[aria-invalid="true"]{border-color:#D3341F}
+.f .err{display:none;margin-top:6px;font-size:13px;color:#D3341F}
+.f input[aria-invalid="true"]+.err{display:block}
+.ap .btn{margin-top:20px}
+.ap-note{margin-top:16px;font-size:13px;line-height:1.5;color:var(--muted);text-align:center}
+.ap-skip{margin-top:4px;text-align:center}
+.ap-skip button{all:unset;cursor:pointer;font-size:13px;color:var(--muted);
+  text-decoration:underline;text-underline-offset:3px}
+.ap-skip button:hover{color:var(--ink)}
+.ap-skip button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+@media (prefers-reduced-motion:reduce){.ap{transform:none}}
+
+/* ── desktop ─────────────────────────────────────────────────────────── */
+@media (min-width:760px){
+  :root{--gut:40px}
+  .nav{height:92px}
+  .nav-links{display:flex}
+  .nav .btn{display:inline-flex}
+  .burger{display:none}
+  .proof-grid{grid-template-columns:.95fr 1.05fr}
+  .proof-grid .vid{justify-self:end;max-width:340px}
+  .stack{grid-template-columns:repeat(2,1fr)}
+  .igs{grid-template-columns:repeat(3,1fr)}
+  .rail{grid-auto-columns:minmax(0,1fr);grid-auto-flow:row;
+    grid-template-columns:repeat(2,1fr);overflow:visible;margin-inline:0;padding-inline:0}
+  .arrows{display:none}
+}
+@media (min-width:1060px){
+  .stack{grid-template-columns:repeat(3,1fr)}
+  #resultados .rail{grid-template-columns:repeat(4,1fr)}
+}
+
+/* ── formulário embutido ──────────────────────────────────────────────
+   Só existe na versão publicada. O iframe da Tally entra com fundo
+   transparente e altura dinâmica, então a moldura é só respiro e um fio:
+   card dentro de card pareceria formulário de terceiro colado na página,
+   que é exatamente o que a gente não quer que pareça. */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.form-wrap{margin-top:36px;padding-top:30px;border-top:1px solid var(--line);
+  scroll-margin-top:92px;min-height:440px}
+.form-wrap iframe{width:100%;border:0;display:block}
+.form-wrap .falta{padding:30px 0;font-size:15px;color:var(--muted)}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bastos" viewBox="0 0 346 98"><path d="M98.3184 25.3438C104.84 25.3438 110.421 27.3457 114.802 31.502C119.342 35.6389 121.542 41.135 121.542 47.6719V66.6162C121.542 72.8766 121.754 77.9234 122.165 81.7871C122.579 85.6734 123.192 88.9953 123.986 91.7754L125.079 95.5996H113.538L112.869 93.5166C112.199 91.4288 111.68 89.2005 111.304 86.8379C110.014 88.3892 108.536 89.8468 106.876 91.208C102.027 95.1837 96.2195 97.1357 89.6143 97.1357C83.687 97.1357 78.564 95.7427 74.502 92.6963L74.4688 92.6709L74.4355 92.6445C70.2827 89.3436 68.3097 84.6618 68.3096 79.0322C68.3096 73.2784 70.2421 68.3986 74.2373 64.6953L74.5938 64.3633C78.3288 60.9531 83.5511 58.1933 90.0508 55.9697L90.0605 55.9668L98.3799 53.1504L98.4209 53.1367L102.389 51.8564C106.407 50.5161 108.693 49.5342 109.636 48.9336C109.876 48.7402 110.294 48.2313 110.294 46.6484C110.294 45.0554 109.884 43.3925 108.969 41.6318L108.946 41.5898L108.926 41.5459C108.181 39.9953 106.939 38.6069 105.04 37.4111C103.334 36.3367 101.026 35.6963 97.9336 35.6963C93.6176 35.6964 89.9173 36.9449 86.7119 39.4219L86.6953 39.4346L86.6777 39.4482C83.7068 41.6766 82.0188 44.8354 81.7275 49.2764L81.5439 52.0801H70.1309L70.3662 48.8613C70.6578 44.8765 71.8759 41.1005 73.9795 37.5625L73.9941 37.5371L74.0098 37.5117C76.2824 33.8558 79.514 30.9512 83.5908 28.7705C87.7918 26.4381 92.7427 25.3438 98.3184 25.3438ZM155.336 25.3438C160.568 25.3438 165.212 26.5162 169.115 29.0186C172.882 31.2946 175.808 34.24 177.784 37.8711C179.774 41.3778 180.947 45.0444 181.239 48.8496L181.487 52.0801H170.124L169.884 49.3418C169.513 45.1123 167.992 41.9027 165.435 39.4834L165.404 39.4551L165.375 39.4258C162.955 37.0063 159.712 35.6963 155.336 35.6963C150.989 35.6963 147.834 36.6647 145.593 38.3125L145.569 38.3301L145.546 38.3467C143.534 39.7669 142.464 41.7863 142.464 44.8564C142.464 46.9209 143.118 48.4831 144.385 49.7578C145.907 51.2024 148.069 52.3972 151.03 53.2324L151.044 53.2363L163.972 56.9482H163.971C169.666 58.5757 174.267 61.0096 177.488 64.4316C180.759 67.9065 182.4 72.1481 182.4 76.9844C182.4 82.8823 179.951 87.8201 175.271 91.6045C170.557 95.4152 164.259 97.1357 156.744 97.1357C151.243 97.1357 146.339 96.08 142.146 93.8369C138.078 91.6611 134.819 88.7707 132.467 85.1445L132.451 85.1201L132.437 85.0957C130.249 81.5769 128.901 77.7883 128.421 73.7549L128.021 70.4004H139.362L139.743 72.958C140.269 76.4901 141.505 79.0698 143.287 80.918C145.299 83.0048 147.472 84.436 149.802 85.2891C152.353 86.1351 154.661 86.5283 156.744 86.5283C160.992 86.5283 164.491 85.6053 167.36 83.8838C169.794 82.4237 171.024 80.2887 171.024 76.9844C171.024 74.5895 170.274 72.753 168.83 71.2637C167.316 69.7019 164.844 68.326 161.101 67.3408L161.086 67.3379L161.072 67.334L148.912 64.0059L148.908 64.0049C143.472 62.51 139.068 60.2388 136.004 56.9961C132.876 53.6853 131.344 49.5692 131.344 44.8564C131.344 41.2917 132.322 37.9877 134.267 35.0195L134.28 35C136.334 31.9201 139.224 29.5737 142.819 27.9219C146.458 26.165 150.661 25.3438 155.336 25.3438ZM256.978 25.3438C263.376 25.3438 269.002 26.9286 273.688 30.248C278.345 33.4866 281.843 37.861 284.181 43.2842C286.499 48.6624 287.626 54.6658 287.626 61.2402C287.626 67.8146 286.499 73.8172 284.181 79.1953C281.843 84.6186 278.345 88.9929 273.688 92.2314C269.001 95.5508 263.376 97.1357 256.978 97.1357C250.578 97.1357 244.923 95.5509 240.164 92.249L240.151 92.2402L240.14 92.2324C235.561 88.9891 232.11 84.6117 229.775 79.1953C227.457 73.8172 226.33 67.8146 226.33 61.2402C226.33 54.6657 227.457 48.6624 229.775 43.2842C232.11 37.868 235.561 33.4913 240.14 30.248L240.151 30.2393L240.164 30.2314C244.923 26.9293 250.577 25.3438 256.978 25.3438ZM318.856 25.3438C324.055 25.3438 328.671 26.5022 332.56 28.9717L333.267 29.4092C336.731 31.6281 339.44 34.445 341.305 37.8711C343.295 41.3778 344.466 45.0444 344.759 48.8496L345.008 52.0801H333.644L333.403 49.3418C333.032 45.1123 331.512 41.9027 328.954 39.4834L328.924 39.4551L328.895 39.4258C326.475 37.0063 323.232 35.6964 318.856 35.6963C314.51 35.6963 311.354 36.6648 309.113 38.3125L309.09 38.3301L309.066 38.3467C307.054 39.7669 305.984 41.7863 305.984 44.8564C305.985 46.9179 306.636 48.4783 307.899 49.752C309.327 51.108 311.316 52.2446 314.001 53.0703L314.551 53.2324L314.564 53.2363L327.492 56.9482H327.491C333.186 58.5757 337.788 61.0095 341.009 64.4316C344.279 67.9065 345.92 72.1481 345.92 76.9844C345.92 82.8824 343.471 87.8201 338.79 91.6045C334.077 95.4152 327.779 97.1357 320.264 97.1357C314.763 97.1357 309.859 96.08 305.665 93.8369C301.597 91.6611 298.339 88.7706 295.987 85.1445L295.956 85.0957C293.769 81.5769 292.422 77.7882 291.941 73.7549L291.542 70.4004H302.882L303.264 72.958C303.79 76.4901 305.025 79.0698 306.808 80.918C308.821 83.0062 310.995 84.4372 313.327 85.29C315.876 86.1348 318.182 86.5283 320.264 86.5283C324.512 86.5283 328.011 85.6054 330.881 83.8838C333.314 82.4237 334.544 80.2886 334.544 76.9844C334.544 74.5895 333.793 72.753 332.35 71.2637C330.836 69.702 328.364 68.326 324.62 67.3408L324.606 67.3379L324.592 67.334L312.432 64.0059L312.429 64.0049C306.993 62.51 302.588 60.2389 299.523 56.9961C296.395 53.6853 294.864 49.5691 294.864 44.8564C294.864 41.2917 295.843 37.9876 297.787 35.0195L297.793 35.0098L297.8 35C299.842 31.9373 302.712 29.6006 306.279 27.9502C309.932 26.1734 314.156 25.3438 318.856 25.3438ZM31.416 0C36.7733 1.81524e-05 41.7123 1.10844 46.1738 3.37695C50.6327 5.55898 54.1804 8.64185 56.7178 12.6328C59.3334 16.5268 60.6562 20.8497 60.6562 25.5283C60.6561 29.4392 59.721 33.0747 57.8242 36.3691L57.8232 36.3682C56.0954 39.4321 53.8667 42.0074 51.1357 44.0557L51.1084 44.0771L51.0801 44.0977C50.8319 44.2749 50.5806 44.4445 50.3301 44.6113C50.9933 44.9647 51.6602 45.3485 52.3281 45.7637C55.8763 47.8845 58.8526 50.8354 61.2744 54.54C63.959 58.418 65.2637 62.9105 65.2637 67.8965C65.2635 73.0312 63.9723 77.7601 61.3652 82.0088C58.7324 86.2992 54.9114 89.6463 50.0381 92.083L50.0273 92.0889L50.0166 92.0938C45.1747 94.4672 39.5848 95.5996 33.3359 95.5996H0V0H31.416ZM206.118 26.8799H224.55V37.4883H206.118V84.9922H224.55V95.5996H194.998V37.4883H182.71V26.8799H194.03C194.426 26.8798 194.635 26.7848 194.8 26.6533C194.973 26.4565 194.998 26.3238 194.998 26.168V10.2402H206.118V26.8799ZM95.0205 65.373L95.0117 65.376L95.0039 65.3789C89.5769 67.1057 85.6727 69.0875 83.0957 71.2178C80.88 73.115 79.8146 75.4308 79.8145 78.3916C79.8145 81.2309 80.7149 83.0099 82.2373 84.2129C84.0445 85.5731 86.6219 86.4004 90.2539 86.4004C93.2571 86.4004 96.339 85.5846 99.5322 83.8418C102.568 82.1029 105.242 79.3704 107.499 75.4785C109.64 71.7013 110.806 66.7955 110.806 60.5996V60.248L95.0205 65.373ZM256.978 35.9521C250.825 35.9523 246.282 38.1444 242.979 42.4502C239.667 46.793 237.834 52.9861 237.834 61.3682C237.834 69.6501 239.661 75.7989 242.972 80.1455C246.259 84.2711 250.801 86.4003 256.978 86.4004C263.172 86.4004 267.663 84.2608 270.863 80.1367L270.868 80.1318C274.256 75.7869 276.122 69.644 276.122 61.3682C276.122 52.999 274.252 46.817 270.868 42.4766L270.851 42.4541L270.834 42.4316C267.619 38.1452 263.132 35.9522 256.978 35.9521ZM11.1201 84.9922H33.3359C40.4792 84.9922 45.4476 83.2671 48.7188 80.2744C52.1528 77.1255 53.8875 73.1266 53.8877 68.0244C53.8877 62.8999 52.1789 58.8935 48.8213 55.75L48.8096 55.7383L48.7969 55.7266C45.5291 52.5981 40.5425 50.7998 33.3359 50.7998H11.1201V84.9922ZM11.1201 40.1924H31.6719C35.6617 40.1924 38.9382 39.4898 41.5957 38.2031C44.3171 36.7999 46.2523 35.0273 47.542 32.9258C48.87 30.6773 49.536 28.2314 49.5361 25.5283C49.5361 22.9451 48.8464 20.5499 47.4316 18.2861L47.3965 18.2275C46.0963 16.0378 44.1536 14.2317 41.4375 12.8369L41.3936 12.8145L41.3516 12.79C38.8196 11.3834 35.634 10.6084 31.6719 10.6084H11.1201V40.1924Z" fill="currentColor"/></symbol>
+  <symbol id="ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="arrL" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="arrR" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<!-- ── POPUP DE APLICAÇÃO ──────────────────────────────────────────────────
+     Abre sozinho pouco depois do carregamento. Coleta nome, e-mail e
+     WhatsApp e segue para o Tally com os três já preenchidos, somados ao
+     rastro de origem (utm_*, ad_id, fbclid).
+
+     ⚠️ PRÉ-REQUISITO NO TALLY: as três perguntas precisam ter, em
+     Settings → Key, exatamente estas chaves — senão o preenchimento não
+     acontece e a pessoa redigita tudo:
+         nome · email · whatsapp
+     ──────────────────────────────────────────────────────────────────── -->
+<div class="ov" id="ap-ov" role="dialog" aria-modal="true" aria-labelledby="ap-t" aria-hidden="true">
+  <div class="ap">
+    <button class="ap-x" type="button" id="ap-x" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <span class="eyebrow">Aplicação</span>
+    <h2 id="ap-t">Vamos falar da sua marca.</h2>
+    <p class="sub">Deixe seus dados e siga para o formulário. Leva 4 minutos.</p>
+
+    <form class="fields" id="ap-f" novalidate>
+      <div class="f">
+        <label for="ap-n">Nome</label>
+        <input id="ap-n" name="nome" type="text" autocomplete="name" required placeholder="Como você se chama">
+        <span class="err">Escreva seu nome.</span>
+      </div>
+      <div class="f">
+        <label for="ap-e">E-mail</label>
+        <input id="ap-e" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="voce@email.com">
+        <span class="err">Confira o e-mail.</span>
+      </div>
+      <div class="f">
+        <label for="ap-w">WhatsApp</label>
+        <input id="ap-w" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(31) 99999-9999">
+        <span class="err">Confira o número com DDD.</span>
+      </div>
+      <button class="btn primary block" type="submit">Continuar para a aplicação <svg><use href="#ext"/></svg></button>
+    </form>
+
+    <p class="ap-note">Aceitamos 4 projetos novos por mês.</p>
+    <p class="ap-skip"><button type="button" id="ap-skip">Prefiro ver a página antes</button></p>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav">
+      <a class="logo" href="#topo" aria-label="Brands by Bastos"><svg viewBox="0 0 346 98" role="img" aria-label="Bastos"><use href="#bastos"/></svg></a>
+      <div class="nav-links">
+        <a href="#oferta">A oferta</a>
+        <a href="#resultados">Resultados</a>
+      </div>
+      <a class="btn primary" href="#aplicar">Aplicar <svg><use href="#ext"/></svg></a>
+      <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </nav>
+
+    <div class="hero-grid" id="topo">
+      <div>
+        <span class="eyebrow">Branding para moda &amp; lifestyle</span>
+        <h1 class="display">Marcas desejadas <span class="dim">nascem antes do primeiro drop.</span></h1>
+        <p class="lead">Posicionamento, identidade e aplicação. A marca completa no ar em <b>6&nbsp;semanas</b> — pronta para cobrar o que ela vale, e não o que o concorrente cobra.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#aplicar">Aplicar para um projeto <svg><use href="#ext"/></svg></a>
+          <a class="btn ghost" href="#resultados">Ver resultados</a>
+        </div>
+        <p class="hero-meta">
+          <span><b>4</b> projetos novos por mês</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- ── QUADRADOS DE PERFIL ───────────────────────────────────────────
+         ⚠️ FALTAM DOIS @: só o do estúdio é real. Troque href e o texto
+         de .h nos dois cards marcados com a classe "soon", e tire essa
+         classe — ela existe só para o card não parecer clicável enquanto
+         o link não existe. ───────────────────────────────────────────── -->
+    <div class="igs">
+      <a class="ig blue" href="https://www.instagram.com/brandsbybastos/" target="_blank" rel="noopener">
+        <span class="k">Estúdio</span>
+        <h3>Brands by Bastos</h3>
+        <span class="h">@brandsbybastos</span>
+        <span class="go">Ver os projetos <svg aria-hidden="true"><use href="#ext"/></svg></span>
+      </a>
+      <div class="ig dark soon">
+        <span class="k">Criação</span>
+        <h3>Bruno Bastos</h3>
+        <span class="h">@ a definir</span>
+        <span class="go">Em breve</span>
+      </div>
+      <div class="ig pale soon">
+        <span class="k">Growth</span>
+        <h3>Lucas Machado</h3>
+        <span class="h">@ a definir</span>
+        <span class="go">Em breve</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="wrap" style="display:flex;flex-direction:column;flex:1;padding-inline:0">
+    <div class="menu-top">
+      <a class="logo" href="#topo" aria-label="Brands by Bastos"><svg viewBox="0 0 346 98"><use href="#bastos"/></svg></a>
+      <button class="menu-close" type="button" aria-label="Fechar menu"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </div>
+    <ul>
+      <li><a href="#oferta">A oferta</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="https://www.instagram.com/brandsbybastos/" target="_blank" rel="noopener">Projetos <svg><use href="#ext"/></svg></a></li>
+    </ul>
+    <div class="menu-cta"><a class="btn primary block" href="#aplicar">Aplicar para um projeto <svg><use href="#ext"/></svg></a></div>
+  </div>
+</div>
+
+<main>
+
+  <!-- ── PROVA ─────────────────────────────────────────────────────────── -->
+  <section class="section" id="prova">
+    <div class="wrap">
+      <div class="s-head"><span class="eyebrow">Prova</span></div>
+      <div class="proof-grid">
+        <div>
+          <p class="pull">“Um dos grandes responsáveis pela marca já ter nascido grandona.”</p>
+          <div class="proof-by">
+            <img src="/assets/laura.jpg" alt="" width="46" height="46">
+            <div><div class="n">Laura Corradi</div><div class="d">Founder da CHECKM8</div></div>
+          </div>
+
+          <!-- RESULTADO MEDIDO — ligue quando tiver o número.
+               Tire o atributo hidden e troque os dois textos. -->
+          <div class="metric" hidden>
+            <div class="n">—</div>
+            <p class="t">Resultado medido da marca depois do projeto.</p>
+          </div>
+        </div>
+
+        <figure class="vid">
+          <video id="dep" src="/assets/depoimento-laura.mp4" poster="assets/depoimento-laura-poster.jpg"
+                 muted playsinline preload="metadata"
+                 aria-label="Depoimento de Laura Corradi, fundadora da CHECKM8"></video>
+          <button class="vid-btn" type="button" aria-pressed="false">Ativar som</button>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- ── O QUE MUDA — equação do Dream Outcome ──────────────────────────
+       Adaptada da ilustração "Potential customer + What you offer =
+       Outcome that customers want" (Peter Yang, creatoreconomy.so), que
+       por sua vez ilustra a Value Equation do Hormozi. Aqui em etiqueta
+       de roupa, que é o objeto da categoria: a mesma peça, antes anônima
+       e depois assinada. ───────────────────────────────────────────── -->
+  <section class="section" id="o-que-muda">
+    <div class="wrap">
+      <div class="s-head">
+        <span class="eyebrow">O que muda</span>
+        <h2 class="display h2">A mesma peça. Outra etiqueta.</h2>
+        <p class="lead">O produto que você já faz não precisa mudar. O que muda é o que a etiqueta dele consegue dizer antes de qualquer conversa.</p>
+      </div>
+
+      <div class="eq">
+        <div class="eq-row">
+          <div class="eq-cell">
+            <svg viewBox="0 0 150 208" role="img" aria-label="Etiqueta sem nome">
+          <rect x="10" y="12" width="130" height="184" rx="10" fill="#E6E6E6" stroke="rgba(28,28,28,.14)"/>
+          <circle cx="75" cy="34" r="7" fill="var(--bg)" stroke="rgba(28,28,28,.18)"/>
+          <rect x="34" y="96" width="82" height="7" rx="3.5" fill="#C9C9C9"/>
+          <rect x="44" y="113" width="62" height="7" rx="3.5" fill="#D6D6D6"/>
+          <rect x="52" y="130" width="46" height="7" rx="3.5" fill="#DEDEDE"/>
+        </svg>
+            <div class="eq-cap">Sua marca hoje</div>
+            <p class="eq-sub">Produto bom, etiqueta muda. Quem vê compara por preço, porque não tem com o que mais comparar.</p>
+          </div>
+
+          <div class="eq-op" aria-hidden="true">+</div>
+
+          <div class="eq-cell">
+            <svg viewBox="0 0 150 208" role="img" aria-label="Brands by Bastos">
+          <circle cx="75" cy="104" r="62" fill="var(--accent)"/>
+          <use href="#bastos" x="29" y="91" width="92" height="26.1" color="#fff"/>
+        </svg>
+            <div class="eq-cap">Brands by Bastos</div>
+            <p class="eq-sub">Posicionamento, identidade e aplicação. Seis semanas, do briefing à entrega.</p>
+          </div>
+
+          <div class="eq-op" aria-hidden="true">=</div>
+
+          <div class="eq-cell">
+            <svg viewBox="0 0 150 208" role="img" aria-label="Etiqueta com a marca pronta">
+          <rect x="10" y="12" width="130" height="184" rx="10" fill="#1C1C1C"/>
+          <circle cx="75" cy="34" r="7" fill="var(--bg)"/>
+          <text x="75" y="112" text-anchor="middle" fill="#fff"
+                font-family="Helvetica Neue,Helvetica,Inter,Arial" font-size="18" font-weight="600"
+                letter-spacing="1.2">SUA MARCA<tspan font-size="8" dy="-8">&#174;</tspan></text>
+          <rect x="52" y="128" width="46" height="2" rx="1" fill="rgba(255,255,255,.34)"/>
+          <circle cx="75" cy="150" r="4.5" fill="var(--accent)"/>
+        </svg>
+            <div class="eq-cap">A marca que você imaginou</div>
+            <p class="eq-sub">Assinada, reconhecível e coerente. Escolhida por quem entende — não comparada com quem não entende.</p>
+          </div>
+        </div>
+
+        <p class="eq-foot">É isso que o branding move: não o produto, mas a <b>distância entre o que você vende e o que o cliente acha que está comprando</b>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── OFERTA ────────────────────────────────────────────────────────── -->
+  <section class="section" id="oferta">
+    <div class="wrap">
+      <div class="s-head">
+        <span class="eyebrow">A oferta</span>
+        <h2 class="display h2">O que você recebe.</h2>
+        <p class="lead">Nenhum item aqui é entregue solto. Todos saem da mesma decisão de posicionamento — por isso a marca sai coerente, e não um conjunto de peças bonitas que não conversam.</p>
+      </div>
+      <div class="stack">
+        <article class="item blue">
+          <span class="k">BbBlueprint</span>
+          <h3>Posicionamento</h3>
+          <p>Para quem a marca fala, contra quem ela compete e o que ela promete. É a decisão da qual todo o resto é consequência — e a que separa ter uma logo de ter uma marca que sustenta preço.</p>
+        </article>
+        <article class="item dark">
+          <span class="k">BbBlueprint</span>
+          <h3>Pesquisa de marca</h3>
+          <p>Metodologia autoral voltada para moda: análise de categoria, do concorrente direto e do lifestyle de quem compra. Você recebe o estudo, não só a conclusão.</p>
+        </article>
+        <article class="item pale">
+          <span class="k">BbBlueprint</span>
+          <h3>Naming</h3>
+          <p>Quando couber. Nome que nasce do posicionamento, com checagem de uso e disponibilidade antes de você mandar imprimir etiqueta.</p>
+        </article>
+        <article class="item">
+          <span class="k">Design</span>
+          <h3>Sistema de identidade visual</h3>
+          <p>Marca gráfica e variações, paleta, tipografia e as regras que fazem tudo parecer da mesma marca — em vez de cada peça parecer de uma marca diferente.</p>
+        </article>
+        <article class="item">
+          <span class="k">Design</span>
+          <h3>Território verbal e tom de voz</h3>
+          <p>Como a marca escreve: na página de produto, na etiqueta, no story. É o que transforma medida e preço em narrativa.</p>
+        </article>
+        <article class="item pale">
+          <span class="k">Design</span>
+          <h3>Etiqueta e embalagem</h3>
+          <p>O ponto onde a marca é tocada pela primeira vez. Projetado junto com o resto, não adaptado depois.</p>
+        </article>
+        <article class="item">
+          <span class="k">Aplicação</span>
+          <h3>Direção de arte do primeiro drop</h3>
+          <p>Como fotografar, o que enquadrar, o que não entra. Definido antes de você gastar com produção, não depois.</p>
+        </article>
+        <article class="item">
+          <span class="k">Aplicação</span>
+          <h3>Kit de social media</h3>
+          <p>Feed e stories montados no sistema. Você publica sem ter que inventar layout a cada post — e sem o feed bonito que não vende.</p>
+        </article>
+        <article class="item pale">
+          <span class="k">Motion</span>
+          <h3>Marca em movimento</h3>
+          <p>Logo animado e peças de abertura. Marca que se move é lida como marca maior — e aumenta o valor percebido antes de qualquer argumento.</p>
+        </article>
+        <article class="item">
+          <span class="k">Entrega</span>
+          <h3>Manual de marca</h3>
+          <p>Tudo documentado, para você e para qualquer pessoa que trabalhe com a marca depois de nós. Sem dependência do estúdio.</p>
+        </article>
+        <article class="item">
+          <span class="k">Entrega</span>
+          <h3>Arquivos abertos</h3>
+          <p>Fechamento completo dos arquivos, nos formatos que gráfica, fornecedor e plataforma pedem. A marca é sua, inclusive os fontes.</p>
+        </article>
+        <article class="item pale">
+          <span class="k">Entrega</span>
+          <h3>Vídeo de apresentação</h3>
+          <p>A marca apresentada em vídeo, pronta para você mostrar a sócio, investidor ou fornecedor sem ter que explicar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- ── RESULTADOS ────────────────────────────────────────────────────── -->
+  <section class="section" id="resultados">
+    <div class="wrap">
+      <div class="s-head row">
+        <div>
+          <span class="eyebrow">Resultados</span>
+          <h2 class="display h2">Marcas que já nasceram assim.</h2>
+        </div>
+        <div class="arrows">
+          <button id="prev" aria-label="Anterior" disabled><svg><use href="#arrL"/></svg></button>
+          <button id="next" aria-label="Próximo"><svg><use href="#arrR"/></svg></button>
+        </div>
+      </div>
+
+      <div class="rail" id="rail">
+        <a class="card review" href="https://www.instagram.com/checkm8____/" target="_blank" rel="noopener">
+          <div class="c-art" style="background:#0A0A0A"><img src="/assets/logo-checkm8.jpg" alt="Marca CHECKM8 em letras brancas sobre fundo preto." width="340" height="340" loading="lazy"></div>
+          <div class="c-body">
+            <h3 class="c-name">CHECKM8&#174;</h3>
+            <p class="c-h">@checkm8____<span class="go">&#8599;</span></p>
+            <div class="c-chips"><span>Pesquisa de marca</span><span>Identidade visual</span><span>Brandbook</span></div>
+            <p class="q">“Um dos grandes responsáveis pela marca já ter nascido grandona.”</p>
+            <p class="more">Muito obrigada pela entrega, por todas as dicas e trocas. Vocês são um dos grandes responsáveis pela CHECKM8 já ter nascido grandona.</p>
+            <div class="r-foot">
+              <div class="profile"><img src="/assets/laura.jpg" alt="" width="46" height="46">
+                <div><div class="n">Laura Corradi</div><div class="d">Founder da CHECKM8</div></div></div>
+            </div>
+          </div>
+        </a>
+
+        <a class="card review" href="https://www.instagram.com/mhor_oficial/" target="_blank" rel="noopener">
+          <div class="c-art" style="background:#560504"><img src="/assets/logo-mhor.jpg" alt="Monograma da MHOR em traço claro sobre fundo vermelho escuro." width="340" height="340" loading="lazy"></div>
+          <div class="c-body">
+            <h3 class="c-name">MHOR</h3>
+            <p class="c-h">@mhor_oficial<span class="go">&#8599;</span></p>
+            <div class="c-chips"><span>Pesquisa de marca</span><span>Identidade visual</span><span>Brandbook</span></div>
+            <p class="q">“Um time incrível que trouxe os melhores resultados.”</p>
+            <div class="r-foot">
+              <div class="profile"><img src="/assets/gabriela.jpg" alt="" width="46" height="46">
+                <div><div class="n">Gabriela Paolucci</div><div class="d">Founder da MHOR</div></div></div>
+            </div>
+          </div>
+        </a>
+
+        <a class="card review" href="https://www.instagram.com/ariohaus/" target="_blank" rel="noopener">
+          <div class="c-art" style="background:#2C1912"><img src="/assets/logo-ario.jpg" alt="Marca AЯIO em letras claras sobre fundo marrom escuro." width="340" height="340" loading="lazy"></div>
+          <div class="c-body">
+            <h3 class="c-name">AЯIO</h3>
+            <p class="c-h">@ariohaus<span class="go">&#8599;</span></p>
+            <div class="c-chips"><span>Pesquisa de marca</span><span>Identidade visual</span><span>Brandbook</span></div>
+            <p class="q">“Conseguiu captar exatamente o que queremos transmitir.”</p>
+            <p class="more">Obrigada por ter traduzido tão bem a essência da ARIO! Você conseguiu captar exatamente o que queremos transmitir com a marca, com sensibilidade e personalidade.</p>
+            <div class="r-foot">
+              <div class="profile"><img src="/assets/barbara.jpg" alt="" width="46" height="46">
+                <div><div class="n">Bárbara Adelário</div><div class="d">Founder da Ario</div></div></div>
+            </div>
+          </div>
+        </a>
+
+        <a class="card review" href="https://www.instagram.com/lesad___/" target="_blank" rel="noopener">
+          <div class="c-art" style="background:#7C3835"><img src="/assets/logo-lesad.jpg" alt="Marca Lesád em manuscrito claro sobre fundo vermelho desbotado." width="340" height="340" loading="lazy"></div>
+          <div class="c-body">
+            <h3 class="c-name">Lesád</h3>
+            <p class="c-h">@lesad___<span class="go">&#8599;</span></p>
+            <div class="c-chips"><span>Pesquisa de marca</span><span>Identidade visual</span><span>Brandbook</span></div>
+            <p class="q">“Vocês tornaram meu sonho palpável.”</p>
+            <p class="more">Conseguiram compreender minha visão e traduzi-la visualmente com muita sensibilidade e coerência. Vocês tornaram meu sonho palpável e fizeram um trabalho incrível. Obrigada pelo seu profissionalismo e pela atenção.</p>
+            <div class="r-foot">
+              <div class="profile"><img src="/assets/marcella.jpg" alt="" width="46" height="46">
+                <div><div class="n">Marcella Sadi</div><div class="d">Founder da Lesád</div></div></div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- ── OI, EU SOU O LUCAS ──────────────────────────────────────────────
+       Estética da seção "Oi, eu sou o andré" do marcados.me: faixa preta
+       de ponta a ponta, foto à esquerda, pílula de rótulo, headline branca
+       e parágrafos curtos em cinza com um fio no meio.
+
+       A foto ainda não existe: no lugar dela há um slot reservado, no mesmo
+       4:5 que o retrato definitivo vai ocupar. Para preencher, troque a
+       <figure class="me-ph slot"> por <figure class="me-ph"> com um <img>
+       dentro — o CSS da moldura já está pronto. ───────────────────────── -->
+  <section class="me" id="lucas">
+    <div class="wrap">
+      <div class="me-grid">
+        <figure class="me-ph slot" role="img" aria-label="Espaço reservado para a foto do Lucas">
+          <span class="slot-k">Foto</span>
+          <span class="slot-t">Retrato 4:5, mínimo 900&times;1125</span>
+        </figure>
+
+        <div>
+          <span class="pill">Lucas Machado</span>
+          <h2>Oi, eu sou o Lucas</h2>
+
+          <div class="me-body">
+            <p>Sou co-founder da Brands by Bastos e cuido da parte que começa depois que a marca fica pronta: fazer ela vender.</p>
+
+            <p>Engenheiro metalúrgico formado pela UFMG, trabalhei em multinacionais do setor antes de migrar para growth e vendas. O que eu trouxe da engenharia não foi o diploma — foi o hábito de medir antes de opinar.</p>
+
+            <p>Nos últimos anos trabalhei dentro de dois funis no mercado digital. Entrei para destravar aquisição e conversão: ajustar a oferta, reescrever as etapas que perdiam gente pelo caminho e instrumentar o que ninguém estava medindo.</p>
+
+            <hr>
+
+            <p>Em três meses, os dois saíram de <b>R$ 170 mil</b> para <b>R$ 550 mil</b> de faturamento mensal. Mais que triplicou.</p>
+
+            <p>Não foi anúncio novo nem público novo. Foi a mesma oferta dita com mais precisão, para a mesma gente, num caminho que parava de vazar.</p>
+
+            <hr>
+
+            <p>É por isso que a Brands by Bastos não entrega só identidade visual. Marca bonita que ninguém encontra é custo, não investimento.</p>
+
+            <p>O Bruno constrói a marca. Eu construo o caminho até a venda. É essa segunda metade que quase nenhum estúdio de branding tem — e é a razão de a gente conseguir falar de faturamento numa conversa sobre logo.</p>
+          </div>
+
+          <div class="me-tags"><span>Growth</span><span>Comercial</span><span>Estratégia</span><span>Produtos digitais</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA FINAL ─────────────────────────────────────────────────────── -->
+  <section class="close" id="contato">
+    <div class="wrap">
+      <h2 class="display h2">Antes do primeiro drop, <span class="dim">vem a primeira conversa.</span></h2>
+      <p class="lead">O formulário leva 4 minutos e não é cadastro: é a primeira camada do diagnóstico. O que você responder ali é o que a gente estuda antes de sentar com você.</p>
+      <div class="form-wrap" id="aplicar">
+        <iframe id="bbb-form" data-src="https://motor.brandsbybastos.com.br/formulario"
+          loading="lazy" width="100%" height="520" frameborder="0" scrolling="no"
+          title="Aplicar para um projeto"></iframe>
+      </div>
+      <div class="close-actions">
+        <a class="btn ghost" href="mailto:brands.by.bastos@gmail.com">Prefiro escrever um e-mail</a>
+      </div>
+      <div class="close-meta">
+        <div><span>Aceitamos <b>4 projetos novos por mês</b> — é o que o estúdio entrega sem terceirizar nada.</span></div>
+        <div><span>Lemos cada aplicação e respondemos a todas, <b>com ou sem projeto</b> entre a gente.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap">
+      <a class="foot-mark" href="#topo" aria-label="Brands by Bastos"><svg viewBox="0 0 346 98"><use href="#bastos"/></svg></a>
+      <div class="foot-row">
+        <span>© 2026 Brands by Bastos</span>
+        <ul>
+          <li><a href="mailto:brands.by.bastos@gmail.com">brands.by.bastos@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/brandsbybastos/" target="_blank" rel="noopener">Instagram <svg><use href="#ext"/></svg></a></li>
+          <li><a href="#resultados">Resultados</a></li>
+        </ul>
+        <span class="colophon">Fontes — Helvetica Neue · Times New Roman</span>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+/* menu */
+(function(){var m=document.getElementById('menu'),b=document.querySelector('.burger'),
+  c=m.querySelector('.menu-close');
+function set(o){m.classList.toggle('open',o);m.setAttribute('aria-hidden',!o);
+  b.setAttribute('aria-expanded',o);document.body.classList.toggle('lock',o)}
+b.onclick=function(){set(true)};c.onclick=function(){set(false)};
+m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();
+
+/* rail dos resultados: um card por passo, só no mobile */
+(function(){var r=document.getElementById('rail'),p=document.getElementById('prev'),
+  n=document.getElementById('next');if(!r||!p)return;
+function step(){return r.firstElementChild.getBoundingClientRect().width+12}
+function upd(){var max=r.scrollWidth-r.clientWidth;
+  p.disabled=r.scrollLeft<=2;n.disabled=r.scrollLeft>=max-2}
+p.onclick=function(){r.scrollBy({left:-step(),behavior:'smooth'})};
+n.onclick=function(){r.scrollBy({left:step(),behavior:'smooth'})};
+r.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})();
+
+/* depoimento: toca mudo ao entrar na tela, botão devolve o som.
+   As legendas estão queimadas no arquivo, então o vídeo funciona sem áudio. */
+(function(){
+  var v=document.getElementById('dep'); if(!v) return;
+  var b=v.parentNode.querySelector('.vid-btn'), fora=false;
+
+  function rotular(){
+    b.textContent = v.muted ? 'Ativar som' : 'Desativar som';
+    b.setAttribute('aria-pressed', String(!v.muted));
+  }
+  function tocar(){ var p=v.play(); return (p&&p.catch)?p:{catch:function(){}} }
+
+  function alternar(){
+    if(v.muted){
+      v.muted=false; v.volume=1;
+      /* Safari e iOS pausam o elemento quando se tira o mudo de um vídeo que
+         começou sem gesto do usuário. Este play() é o que devolve o som; se
+         o navegador recusar, volta a mudo em vez de ficar parado e calado. */
+      tocar().catch(function(){
+        /* recusado: volta a mudo, mas avisa em vez de ficar calado sem motivo */
+        v.muted=true; b.textContent='Toque de novo';
+        setTimeout(rotular,2200);
+      });
+    } else {
+      v.muted=true;
+    }
+    rotular();
+  }
+
+  b.addEventListener('click',alternar);
+  /* o quadro inteiro também alterna: alvo maior no celular */
+  v.addEventListener('click',alternar);
+
+  /* se o navegador pausar logo depois de desmutar, retoma — mas só quando
+     a pausa não veio de o vídeo ter saído da tela */
+  v.addEventListener('pause',function(){
+    if(!fora && !v.muted && !v.ended) tocar().catch(function(){});
+  });
+  v.addEventListener('ended',function(){ v.muted=true; rotular() });
+
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        fora=!e.isIntersecting;
+        if(e.isIntersecting) tocar().catch(function(){}); else v.pause();
+      });
+    },{threshold:.4}).observe(v);
+  }
+  rotular();
+})();
+
+/* ── popup de aplicação ───────────────────────────────────────────────────
+   Abre sozinho DELAY ms depois do load. Leva nome, e-mail e WhatsApp para o
+   Tally já preenchidos. Quem fecha não vê de novo nesta aba; quem envia não
+   vê por 30 dias. Nunca abre para quem chegou direto no #contato. */
+(function(){
+  var DELAY=900, CHAVE='bbb_ap', DIAS=30;
+  var ov=document.getElementById('ap-ov'); if(!ov) return;
+  var form=document.getElementById('ap-f'), fechar=document.getElementById('ap-x'),
+      pular=document.getElementById('ap-skip'), antes=null, aberto=false;
+
+  /* ligue isto se quiser gravar o lead mesmo que ele abandone o Tally.
+     Precisa ser a URL pública do /api/ingest/form do motor comercial. */
+  var CRM='';
+
+  function jaFoi(){
+    try{ if(sessionStorage.getItem(CHAVE+'_x')) return true;
+      var g=JSON.parse(localStorage.getItem(CHAVE)||'null');
+      return !!(g&&g.em&&Date.now()-g.em<DIAS*864e5);
+    }catch(e){ return false }
+  }
+  function focaveis(){
+    return ov.querySelectorAll('button,input,a[href]');
+  }
+  function abrir(){
+    if(aberto) return; aberto=true; antes=document.activeElement;
+    ov.classList.add('on'); ov.setAttribute('aria-hidden','false');
+    document.body.classList.add('lock');
+    setTimeout(function(){ var n=document.getElementById('ap-n'); if(n) n.focus() },260);
+  }
+  function sair(lembra){
+    if(!aberto) return; aberto=false;
+    ov.classList.remove('on'); ov.setAttribute('aria-hidden','true');
+    document.body.classList.remove('lock');
+    if(lembra){ try{ sessionStorage.setItem(CHAVE+'_x','1') }catch(e){} }
+    if(antes&&antes.focus) antes.focus();
+  }
+
+  fechar.onclick=function(){ sair(true) };
+  pular.onclick=function(){ sair(true) };
+  ov.addEventListener('mousedown',function(e){ if(e.target===ov) sair(true) });
+  addEventListener('keydown',function(e){
+    if(!aberto) return;
+    if(e.key==='Escape'){ sair(true); return }
+    if(e.key!=='Tab') return;
+    var f=focaveis(), a=f[0], z=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===a){ e.preventDefault(); z.focus() }
+    else if(!e.shiftKey&&document.activeElement===z){ e.preventDefault(); a.focus() }
+  });
+
+  /* validação */
+  var okEmail=function(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) };
+  var digitos=function(v){ return (v.match(/\d/g)||[]).length };
+  function marca(el,ok){ el.setAttribute('aria-invalid', ok?'false':'true'); return ok }
+
+  /* máscara de telefone, só visual */
+  var tel=document.getElementById('ap-w');
+  tel.addEventListener('input',function(){
+    var d=this.value.replace(/\D/g,'').slice(0,11), o=d;
+    if(d.length>2) o='('+d.slice(0,2)+') '+d.slice(2);
+    if(d.length>7) o='('+d.slice(0,2)+') '+d.slice(2,d.length>10?7:6)+'-'+d.slice(d.length>10?7:6);
+    this.value=o;
+  });
+  form.querySelectorAll('input').forEach(function(i){
+    i.addEventListener('input',function(){ if(i.getAttribute('aria-invalid')==='true') i.setAttribute('aria-invalid','false') });
+  });
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('ap-n'), em=document.getElementById('ap-e');
+    var a=marca(n,n.value.trim().length>1),
+        b=marca(em,okEmail(em.value.trim())),
+        c=marca(tel,digitos(tel.value)>=10);
+    if(!(a&&b&&c)){ (a?(b?tel:em):n).focus(); return }
+
+    var dados={nome:n.value.trim(),email:em.value.trim(),whatsapp:tel.value.trim()};
+    try{ localStorage.setItem(CHAVE,JSON.stringify({em:Date.now()})) }catch(err){}
+
+    /* rede de segurança: grava antes do salto, se o CRM estiver ligado */
+    if(CRM){ try{
+      var corpo=Object.assign({},dados,JSON.parse(localStorage.getItem('bbb_origem')||'{}').d||{});
+      fetch(CRM,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},
+        body:JSON.stringify(corpo)}).catch(function(){});
+    }catch(err){} }
+
+    /* Meta: Contact é o começo da aplicação, não a aplicação. O Lead de
+       verdade dispara quando a Tally avisa que o formulário foi enviado. */
+    if(window.fbq){ try{ fbq('track','Contact',{content_name:'aplicacao'}) }catch(err){} }
+
+    /* Ninguém sai mais da página: o formulário está logo abaixo. O que foi
+       digitado aqui vai junto, para a pessoa não escrever duas vezes. */
+    sair(false);
+    if(window.BBB_preencher) BBB_preencher(dados);
+    var alvo=document.getElementById('aplicar');
+    if(alvo) alvo.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+
+  /* não abre para quem veio direto para o formulário, nem para quem já viu */
+  if(location.hash==='#contato'||jaFoi()) return;
+  if(document.readyState==='complete') setTimeout(abrir,DELAY);
+  else addEventListener('load',function(){ setTimeout(abrir,DELAY) });
+})();
+
+/* ── origem, formulário e evento Lead ────────────────────────────────────
+   O formulário não é de terceiro: é o nosso, servido pelo motor comercial em
+   /formulario, dentro de um iframe. O que viaja entre as duas páginas é um
+   protocolo de duas mensagens — altura e enviado — e nada mais. */
+(function(){
+  'use strict';
+  var CAMPOS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','ad_id','fbclid'];
+  var CHAVE='bbb_origem', DIAS=90;
+
+  function guardada(){
+    try{ var g=JSON.parse(localStorage.getItem(CHAVE)||'null');
+      if(g&&g.em&&Date.now()-g.em<DIAS*864e5) return g.d||{} }catch(e){}
+    return {};
+  }
+
+  var q=new URLSearchParams(location.search), naUrl={};
+  CAMPOS.forEach(function(c){ if(q.get(c)) naUrl[c]=q.get(c) });
+  if(Object.keys(naUrl).length){
+    try{ localStorage.setItem(CHAVE,JSON.stringify({em:Date.now(),d:naUrl})) }catch(e){}
+  }
+  /* A origem guardada vale por 90 dias. É o que salva quem chegou pelo
+     anúncio, saiu, e voltou direto duas semanas depois: nessa segunda visita
+     a URL está limpa e a origem se perderia — justo no visitante que mais
+     vale, porque voltou. */
+  var origem=Object.keys(naUrl).length?naUrl:guardada();
+  origem.pagina=location.origin+location.pathname;
+
+  var quadro=document.getElementById('bbb-form');
+  var base=quadro&&quadro.getAttribute('data-src');
+  var faltaMotor=!base||base.indexOf('MOTOR_'+'URL')!==-1;
+
+  /* Sem endereço do motor não carrega nada: um iframe quebrado dentro da
+     página é pior que um bloco vazio. */
+  if(quadro&&faltaMotor){
+    var nota=document.createElement('p');
+    nota.className='falta';
+    nota.textContent='O formulário entra aqui.';
+    quadro.parentNode.replaceChild(nota,quadro);
+    quadro=null;
+  }
+
+  /* Monta o src com tudo que o formulário precisa saber. Chamado de novo
+     quando o modal entrega nome, e-mail e WhatsApp. */
+  function montar(extra){
+    if(!quadro) return;
+    var u=new URL(base);
+    for(var k in origem) if(origem[k]) u.searchParams.set(k,origem[k]);
+    for(var j in (extra||{})) if(extra[j]) u.searchParams.set(j,extra[j]);
+    quadro.src=u.toString();
+  }
+  montar();
+  window.BBB_preencher=function(dados){ montar(dados) };
+
+  /* O formulário avisa de duas coisas, e só de duas. */
+  window.addEventListener('message',function(e){
+    if(!quadro||e.source!==quadro.contentWindow) return;
+    var m; try{ m=JSON.parse(e.data) }catch(err){ return }
+    if(!m||m.fonte!=='bbb-form') return;
+
+    /* altura: o iframe não sabe se redimensionar sozinho, então ele mede e
+       a página de fora obedece. Sem isso o formulário ganha barra de rolagem
+       própria, que é o que denuncia formulário embutido. */
+    if(m.tipo==='altura'&&m.dados&&m.dados.altura){
+      quadro.style.height=Math.max(280,m.dados.altura+8)+'px';
+      /* a altura reservada só existia para o bloco não pular enquanto o
+         formulário carregava; depois da primeira medida ela atrapalha */
+      quadro.parentNode.style.minHeight='0';
+    }
+
+    /* enviado: o Lead do pixel dispara AQUI, no domínio do site, com o
+       mesmo evento_id que o servidor já usou na Conversions API. Os dois
+       chegam na Meta e viram um evento só. */
+    if(m.tipo==='enviado'){
+      var d=m.dados||{};
+      if(window.fbq) fbq('track','Lead',{content_name:'aplicacao',lead_score:d.score},{eventID:d.evento_id});
+      if(window.dataLayer) window.dataLayer.push({event:'lead_aplicacao',lead_score:d.score});
+      var alvo=document.getElementById('aplicar');
+      if(alvo) alvo.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  });
+})();
+</script>
+</html>
